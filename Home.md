@@ -5,3 +5,5 @@ https://github.com/0-afflatus/baroque-theme
 
 Further details:
 https://github.com/0-afflatus/baroque-theme/wiki
+
+![Baroque Icon Theme preview](https://github.com/0-afflatus/baroque-icon-theme/blob/master/preview.png)
